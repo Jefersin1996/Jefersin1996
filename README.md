@@ -37,7 +37,7 @@ Projetos profissionais, com código não publicado aqui:
 - **Acesso remoto próprio:** substituição de uma ferramenta comercial por solução open source. `MeshCentral` `Linux` `GPO` `PowerShell`
 - **Programa de segurança CIS Controls v8.1:** diagnóstico, plano de evolução e auditoria com scripts. `pfSense` `Zabbix` `PowerShell`
 - **[Recruta](https://recruta.techsolucoes.eng.br):** marketplace que conecta contratantes a prestadores de serviço em Camaçari. `Python` `Docker` `AWS` `Cloudflare`
-- **PDV web:** frente de caixa em nuvem para pequenos comércios. `FastAPI` `SQLite` `Docker` `Nginx`
+- **PDV web:** frente de caixa em nuvem para pequenos comércios. `FastAPI` `SQLite` `Docker` `Nginx` `AWS`
 
 Estudos publicados neste GitHub:
 
