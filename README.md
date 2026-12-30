@@ -14,7 +14,7 @@ Camaçari, Bahia, Brasil
 
 ## Sobre mim
 
-Comecei na TI em 2015, no Exército Brasileiro, cuidando de redes e servidores Linux. Depois passei por segurança eletrônica, indústria e logística. Hoje sou Encarregado de TI, responsável por infraestrutura e segurança.
+Comecei na TI em 2015, no Exército Brasileiro, cuidando de redes e servidores Linux. Depois passei por segurança eletrônica, indústria e logística. Atuo como responsável por infraestrutura e segurança da informação.
 
 Meu ponto forte é pegar ambientes herdados, sem documentação, e colocar ordem: Active Directory reestruturado, rede segmentada, firewall bem configurado, monitoramento e procedimentos escritos.
 
